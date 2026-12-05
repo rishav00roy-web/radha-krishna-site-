@@ -43,7 +43,7 @@ Neither form sends anything from the website. Each one checks the input and then
 
 The donation form asks for the amount, purpose, name and phone number. It takes no payment. The foundation contacts the donor to complete the donation.
 
-**`organisation.email` is a placeholder (`info@example.org`). Replace it with the foundation's real address before launch.** If it is set to `null`, the forms fall back to WhatsApp only.
+`organisation.email` is the foundation's address (`seva@rkpm.org`). If it is set to `null`, the forms fall back to WhatsApp only.
 
 ## Stack
 
