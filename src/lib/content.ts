@@ -203,7 +203,7 @@ export const organisation: Organisation = {
   address: "Horucharai Ali, Pulibor, P.O. Probotia, Jorhat – 785006, Assam, India",
   phone: "9864522165",
   // PLACEHOLDER: replace with the foundation's real address. Contact and donation forms send to it.
-  email: "info@example.org",
+  email: "seva@rkpm.org",
   whatsapp: "919864522165",
   leader_name: "Polash Jyoti Bora",
   leader_title: "Chief Executive Officer",

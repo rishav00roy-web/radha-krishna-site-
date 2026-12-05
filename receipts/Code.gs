@@ -21,7 +21,7 @@ var CONFIG = {
   ORG_ADDRESS: 'Horucharai Ali, Pulibor, P.O. Probotia, Jorhat – 785006, Assam, India',
   ORG_PHONE: '9864522165',
   ORG_IDS: 'CIN U72200AS2025NPL027736 · PAN AALCG8370M · CSR Reg. CSR00091344 · NGO Darpan AS/2025/0586563',
-  ORG_EMAIL: '',            // TO FILL: the foundation's email, used as reply-to and printed on receipts
+  ORG_EMAIL: 'seva@rkpm.org', // the foundation's email, used as reply-to and printed on receipts
   SIGNATORY_NAME: '',       // TO FILL: who signs receipts, e.g. the CEO's name
   SIGNATORY_TITLE: '',      // TO FILL: their title
   // GGF holds 80G; its 80G reference is the PAN (Rishav, 2026-11-27). If the 80G approval (Form 10AC) gives a
